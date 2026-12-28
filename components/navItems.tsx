@@ -5,7 +5,7 @@ import Link from "next/link"
 import {usePathname} from "next/navigation"
 import {cn} from "@/lib/utils"
 const navItems = [
-    {label: 'Home', href: '/'},
+    {label: 'Home', href: '/home'},
     {label: 'Companions', href:'/companions'},
     {label:'My Journey', href:'my-journey'}
 ]
